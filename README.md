@@ -28,13 +28,23 @@
 
 ## 安装
 
-1. 在你的项目文件夹里放好 `paper/`（放论文 PDF）和 `输出/`（放结果）。
-2. 把本仓库的 `.agents/` 文件夹复制到项目文件夹根目录，得到 `.agents/skills/paper-simplify`、`paper-review`、`paper-revise`。
-3. 运行读图和词表工具需要 Python 3，以及 `pypdfium2`、`pdfplumber`、`pillow`：
+在你自己的项目文件夹里（不是本仓库文件夹）运行一行命令：
 
-   ```
-   pip install pypdfium2 pdfplumber pillow
-   ```
+```
+git clone --depth 1 https://github.com/yiningzhang1109-cloud/paper-simplify-skills /tmp/paper-simplify-skills && bash /tmp/paper-simplify-skills/install.sh
+```
+
+脚本会做四件事：
+1. 把三个 skill 复制到 `.agents/skills/`（已有同名 skill 时会先问是否覆盖，默认跳过）；
+2. 建好 `paper/`（放论文 PDF）和 `输出/`（放结果）；
+3. 检查 Python 3，并在缺少时安装 `pypdfium2`、`pdfplumber`、`pillow`（读图和词表工具需要）；
+4. 提示下一步。
+
+装完后在 AI agent 里打开这个项目，输入 `/paper-simplify` 确认能识别。
+
+如果仓库是私有的，需要先被邀请为协作者，并在电脑上登录过 GitHub（`gh auth login` 或配置 SSH），否则 clone 会失败。
+
+更新 skill 时重新运行同一条命令，遇到覆盖提示选 `y` 即可。
 
 ## 使用：一篇论文的完整流程
 
