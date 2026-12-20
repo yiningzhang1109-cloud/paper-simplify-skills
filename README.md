@@ -42,8 +42,6 @@ git clone --depth 1 https://github.com/yiningzhang1109-cloud/paper-simplify-skil
 
 装完后在 AI agent 里打开这个项目，输入 `/paper-simplify` 确认能识别。
 
-如果仓库是私有的，需要先被邀请为协作者，并在电脑上登录过 GitHub（`gh auth login` 或配置 SSH），否则 clone 会失败。
-
 更新 skill 时重新运行同一条命令，遇到覆盖提示选 `y` 即可。
 
 ## 使用：一篇论文的完整流程
